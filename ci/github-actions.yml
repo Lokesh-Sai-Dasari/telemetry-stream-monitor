@@ -1,0 +1,9 @@
+# Copy to .github/workflows/ci.yml to enable.
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo test --release
